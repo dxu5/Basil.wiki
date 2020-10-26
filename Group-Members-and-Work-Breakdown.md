@@ -1,3 +1,5 @@
+### Team Members 
+**Nate Oh**, **Derek Xu**, **Zhang Zhang**, **Lisa Lam**
 ### October 26 - 27
 * Built skeleton - **Derek**
 * Build backend user auth - **Zhang / Derek**
