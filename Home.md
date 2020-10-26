@@ -3,10 +3,8 @@ Welcome to the Basil wiki!
 # Basil Design Documents
 
 [Basil Live]()
-
-+ [MVP list](mvp-list)
-+ [Database Schema](database-schema)
-+ [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes-and-components)
-+ [Backend routes](backend-routes)
++ [Background and Overview](Background and Overview)
++ [Functionality and MVP](Functionality and MVP)
++ [Technologies and Technical Challenges](Technologies and Technical Challenges)
++ [Group Members and Work Breakdown](Group Members and Work Breakdown)
 
