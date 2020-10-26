@@ -3,6 +3,7 @@ Welcome to the Basil wiki!
 # Basil Design Documents
 
 [Basil Live]()
+
 + [Background and Overview](background and overview)
 + [Functionality and MVP](functionality and mvp)
 + [Technologies and Technical Challenges](technologies and technical challenges)
