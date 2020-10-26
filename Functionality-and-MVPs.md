@@ -1,16 +1,16 @@
 ### 1. New account creation, login, and guest/demo login (1 Day)
-  * Users can sign up, login, log out
+  + Users can sign up, login, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating and viewing meal plans)
 ### 2. Home Page (2 Days)
   + Displays Calendar with User's current meal plan
   + Users can see a progress bar as well as create meal plans if the old one has expired
   + Users can create custom meals plans, see past meal plans, and analyze statistics
-### 3. Home Page (2 Days)
-  + Displays Calendar with User's current meal plan
-  + Users can see a progress bar as well as create meal plans if the old one has expired
-  + Users can create custom meals plans, see past meal plans, and analyze statistics
   + Users can check off meals that they completed via the calendar
+### 3. Meal Plan (2 Days)
+  + Users can generate a meal plan based on a pre-filled form
+  + Users can decide whether or not to save the meal plan for the week and regenerate meal plans until they find one they like
+  + Users can see individual meals
 ### 4. Individual Meal Show Page (2 Days)
   + Meal Show Page will provide users with additional information about current meal
   + Users can see ingredients, nutritional facts, and instructions for the meal
