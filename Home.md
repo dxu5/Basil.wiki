@@ -2,7 +2,7 @@ Welcome to the Basil wiki!
 
 # Basil Design Documents
 
-[Basil Live]()
+[Basil Live](https://basil-mern.herokuapp.com/)
 
 + [Background and Overview](background-and-overview)
 + [Functionality and MVP](functionality-and-mvps)
